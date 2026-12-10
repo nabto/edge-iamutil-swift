@@ -2,7 +2,7 @@
 
 This utility component simplifies user pairing and management through the IAM API on Nabto Edge embedded devices. Distributed as a Swift Package; it builds on top of the [Nabto Edge Client SDK wrapper](https://github.com/nabto/edge-client-swift).
 
-Supports iOS 13+.
+Supports iOS 15+.
 
 ## Installation
 
